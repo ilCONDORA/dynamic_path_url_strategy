@@ -15,7 +15,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  flutter_url_strategy: ^1.0.0
+  dynamic_path_url_strategy: ^1.0.0
 ```
 
 ## Usage
