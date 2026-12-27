@@ -1,0 +1,23 @@
+name: dynamic_path_url_strategy_example
+description: Shows the function of Flutter that replaces dynamic_path_url_strategy.
+publish_to: "none"
+version: 1.1.0+1
+
+environment:
+  # The same range as the package: pub.dev formats this app with the minimum Dart version of the package, so a newer
+  # syntax would cost 10 points.
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins: # usePathUrlStrategy()
+    sdk: flutter
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  # The analysis_options.yaml of the package also applies to this app, and it takes its rules from here.
+  very_good_analysis: ^11.0.0
+
+flutter:
+  uses-material-design: true

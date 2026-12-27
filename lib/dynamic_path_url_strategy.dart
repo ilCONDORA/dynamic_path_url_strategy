@@ -1,20 +1,13 @@
-library dynamic_path_url_strategy;
-
-import 'src/url_strategy_stub.dart'
-    if (dart.library.html) 'src/url_strategy_web.dart';
-
-/// Configures the URL strategy for the web platform to use paths instead of hash URLs.
-/// 
-/// On the web, this will remove the '#' from URLs.
-/// On other platforms, this method is a no-op.
-/// 
-/// Example usage:
+/// Removes the `#` from the URLs of a Flutter web app.
+///
+/// Flutter now does it itself, on every platform: new code should call `usePathUrlStrategy()` from
+/// `package:flutter_web_plugins/url_strategy.dart`. The README explains how to switch.
+///
+/// This file is the whole public API: import it instead of the files in `src/`.
+///
 /// ```dart
-/// void main() {
-///   setPathUrlStrategy();
-///   runApp(MyApp());
-/// }
+/// import 'package:dynamic_path_url_strategy/dynamic_path_url_strategy.dart';
 /// ```
-void setPathUrlStrategy() {
-  initializeUrlStrategy();
-}
+library;
+
+export 'src/url_strategy/set_path_url_strategy.dart';

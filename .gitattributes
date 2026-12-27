@@ -1,0 +1,4 @@
+# Let the repository, not each machine's git config, decide line endings: text files are
+# stored with LF and checked out with the platform's line ending. This avoids diffs that only
+# change line endings between Windows and macOS.
+* text=auto

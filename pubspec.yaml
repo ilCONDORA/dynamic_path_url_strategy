@@ -1,7 +1,10 @@
 name: dynamic_path_url_strategy
-description: "A Flutter package that provides a clean way to handle URL strategy for web applications, removing the '#' from URLs while maintaining compatibility with non-web platforms"
-version: 1.0.0
+description:
+  "Removes the # from the URLs of Flutter web apps. Flutter now does it itself with usePathUrlStrategy():
+  the README explains how to switch."
+version: 1.1.0
 homepage: https://github.com/ilCONDORA/dynamic_path_url_strategy
+repository: https://github.com/ilCONDORA/dynamic_path_url_strategy
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
@@ -24,6 +27,7 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^4.0.0
+  # Lint rules. For config look for the analysis_options.yaml file in the root directory.
+  very_good_analysis: ^11.0.0
 
 flutter:
